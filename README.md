@@ -5,6 +5,9 @@
 ### Require
 
 This Code Required A POSIX C Compiler
-gcc
 
 `apt install gcc`
+
+### Compiler
+To Compile This Code just Run
+`gcc a.c`
