@@ -10,4 +10,5 @@ This Code Required A POSIX C Compiler
 
 ### Compiler
 To Compile This Code just Run
+
 `gcc a.c`
